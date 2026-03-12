@@ -1,0 +1,9 @@
+com\danpss\servlet\RegisterServlet.class
+com\danpss\util\DatabaseConnection.class
+com\danpss\servlet\RecommendationServlet$JobRecommendation.class
+com\danpss\servlet\ApplyJobServlet.class
+com\danpss\servlet\ProfileServlet.class
+com\danpss\servlet\RecommendationServlet.class
+com\danpss\servlet\JobPostServlet.class
+com\danpss\servlet\LoginServlet.class
+com\danpss\servlet\LogoutServlet.class
